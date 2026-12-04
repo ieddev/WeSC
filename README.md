@@ -1,0 +1,2 @@
+# WeSC
+Weak Signal Chat
